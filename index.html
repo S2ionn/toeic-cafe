@@ -416,7 +416,7 @@ table.rk small{display:block;font-size:13px;color:#7a6a4f}
 .sets button.done{background:#e7f1ea}
 .sets button.weak{background:#f3dada;border-color:var(--red)}
 .card{text-align:center;padding:30px 18px 24px;min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.card .w{font-size:54px;line-height:1.1;color:var(--ink);word-break:break-all}
+.card .w{font-size:clamp(28px,9.5vw,54px);line-height:1.15;color:var(--ink);word-break:keep-all;overflow-wrap:normal}
 .card .num{font-size:14px;color:#8a7a5a}
 .card .say{align-self:center;padding:4px 14px;font-size:15px;border-width:1px}
 .mean{list-style:none;margin:10px auto 0;text-align:left;max-width:460px;width:100%;border-top:2px solid var(--ink)}
@@ -429,7 +429,7 @@ table.rk small{display:block;font-size:13px;color:#7a6a4f}
 .vx .ex button{flex:none;padding:2px 8px;font-size:14px;border:1.5px solid var(--ink);background:var(--paper);font-family:inherit;cursor:pointer}
 .vx .row2{display:grid;grid-template-columns:44px 1fr;gap:6px;padding:5px 4px;border-bottom:1px solid var(--line);font-size:16px}
 .vx .row2 span:first-child{color:#7a6a4f;font-size:14px;padding-top:1px}
-.mean li .ps{flex:none;width:30px;height:30px;display:grid;place-items:center;background:var(--cream);border:2px solid var(--ink);font-size:15px}
+.mean li .ps{flex:none;min-width:30px;width:auto;min-height:30px;height:auto;padding:2px 7px;display:inline-grid;place-items:center;background:var(--cream);border:2px solid var(--ink);font-size:15px;white-space:nowrap;align-self:flex-start}
 .cardbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 .cardbtns button{padding:12px;font-size:20px}
 .cardbtns .know{background:var(--green);color:#fff;border-color:var(--green-d)}
